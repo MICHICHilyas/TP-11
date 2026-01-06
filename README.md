@@ -43,6 +43,23 @@ Ce projet utilise **Spring Data REST** pour exposer automatiquement des entités
 mvn spring-boot:run
 ```
 
+## 📸 Captures d'écran
+
+### API HAL Browser
+![HAL Browser](image.png)
+
+### Liste des Comptes
+![List Comptes](image-1.png)
+
+### Détail d'un Compte
+![Detail Compte](image-2.png)
+
+### Test POST
+![POST](image-3.png)
+
+### HATEOAS Links
+![HATEOAS](image-4.png)
+
 ---
 
 **TP 11** - Spring Data REST  
